@@ -70,3 +70,7 @@ cd seu-repositorio
 
 jupyter notebook
 
+
+## 🌐 Acesse o projeto
+
+👉 https://fernandodevelo.github.io/visualizacao-dados/visualizando_dados.html
